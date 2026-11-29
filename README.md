@@ -9,7 +9,7 @@ Every task is a **GitHub Issue**. A reviewer checks progress here.
 | Path | What it holds |
 |------|---------------|
 | `resume/` | Current resume (PDF) plus a plain-text copy so changes show in diffs |
-| `roadmap/` | Full-stack interview roadmap: 23 topics, 460 questions, 6-phase study plan. [**View it rendered**](https://htmlpreview.github.io/?https://github.com/devghule/personal-work-tracker/blob/main/roadmap/interview-roadmap.html) · [source](roadmap/interview-roadmap.html) |
+| `roadmap/` | Full-stack interview roadmap: 23 topics, 460 questions, 6-phase study plan. **[Open the roadmap](roadmap/README.md)** (one page per topic) |
 
 ## How each issue is written
 
