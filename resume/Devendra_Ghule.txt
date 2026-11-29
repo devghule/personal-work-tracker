@@ -1,0 +1,92 @@
+Devendra Ghule
+
+Software Engineer | Backend & AI
+devdghule24@gmail.com
+
+Pune
+
+devghule.github.io
+
+linkedin.com/in/devendra-ghule
+
+github.com/devghule
+
+Profile
+Software Engineer with 1+ year of production experience building backend systems for a multi-tenant SaaS platform using
+TypeScript, Node.js and NestJS, with MongoDB, PostgreSQL, Redis and RabbitMQ. Engineered LLM features end to end,
+including RAG retrieval, prompt-injection defense and per-tenant cost controls. Published researcher in applied machine
+learning.
+
+Experience
+Software Engineer | OneKampas Technologies | Jan 2026 – Sep 2026 | Pune⁠
+Multi-tenant campus placement platform, piloted with ~150 students in internal testing
+Owned the design and delivery of a RAG-based AI support assistant over 300+ knowledge chunks, using hybrid lexical +
+semantic retrieval on ChromaDB, quantized ONNX embeddings and intent routing, raising answer relevance from ~45%
+to ~80% on an internal test set.
+Engineered a layered prompt-injection defense (input screening, role separation, untrusted-context isolation, tenantscoped retrieval, output validation) that blocked 40+ direct and indirect attack prompts in testing.
+Cut LLM calls by ~30% by answering common queries from FAQ matching and Redis-cached responses, and reduced
+prompt tokens by ~40% through intent-based context filtering, with per-institution budgets and fallback model routing.
+Engineered an event-driven notification pipeline with RabbitMQ and Firebase Cloud Messaging, verified across ~2,000
+test notifications, with delivery moved off the request path.
+Led development of AI-assisted coding assessments on Judge0 (AI-generated test cases, deterministic grading, sandboxed
+execution), validated across 70+ assessment attempts.
+Implemented Redis caching on high-traffic APIs, cutting response times by ~40%, and consolidated multiple Student
+Employability Index implementations into one tested service.
+
+Software Engineer Trainee | OneKampas Technologies | Jul 2025 – Jan 2026 | Pune⁠
+Developed REST APIs in NestJS and MongoDB, including JWT authentication and push-notification flows for the React
+Native app.
+Owned the design and launch of the company website (onekampas.com⁠ ) as a responsive production web app.
+
+Web Developer Intern | Inorbvict Healthcare | Jan 2025 – Jul 2025 | Pune
+Delivered 3+ responsive production web pages from Figma wireframes (WordPress, Wix), cutting stakeholder revision
+cycles by two rounds.
+
+Projects
+ReportPilot⁠ , Meta Ads to Google Sheets Automation with AI Insights
+Tech: NestJS, TypeScript, PostgreSQL, Prisma, React, OpenAI, Gemini, Meta Graph API, Google Sheets API, GitHub Actions
+Engineered a Google Sheets add-on that imports Meta Ads data on schedule with AI insights, featuring a timezone-aware
+scheduler with retries and OAuth with AES-encrypted tokens.
+Integrated OpenAI and Gemini for report insights, formula generation and column recommendations, with token caps
+and tiered rate limiting (10 AI requests/min, 120 requests/min globally).
+Architected 21 modules, 79 REST endpoints and 22 data models, backed by 130 automated tests, GitHub Actions CI, health
+checks, a scheduler heartbeat, API metrics and audit logging.
+
+Agent Recovery Platform⁠ , Reliability Layer for LLM Agents
+Tech: Python, FastAPI, PostgreSQL, Docker, GitHub Actions, React
+Engineered a recovery layer for LLM agents where the LLM proposes and a deterministic policy decides, preventing
+duplicate non-idempotent writes after lost tool responses.
+In an adversarial scenario, the same 0.95-confidence “retry” proposal caused a duplicate write under naive execution. The
+policy blocked it, verified actual state first, and kept writes at 1.
+Built a benchmark harness that ran 750 runs (2 failure scenarios x 3 strategies) with exact Clopper-Pearson 95% confidence
+intervals, recording 0 unsafe duplicates for the constrained strategy.
+
+Designed a provider-agnostic reasoner (Anthropic, Gemini, OpenRouter) with schema-forced structured output that fails
+closed on malformed output. Backed by 580+ automated tests on real PostgreSQL in CI and a full audit trail.
+
+Skills
+Languages: TypeScript, JavaScript, Python, SQL
+Backend: Node.js, NestJS, FastAPI, REST APIs, JWT, OAuth 2.0, RabbitMQ, Prisma
+Databases: PostgreSQL, MongoDB, Redis
+AI / ML: RAG, LLMs (OpenAI, Gemini), ChromaDB, Vector Databases, Embeddings, Prompt Injection Defense, Semantic
+Search, Prompt Engineering, NLP, scikit-learn, Pandas, NumPy
+Frontend: React.js, Next.js, React Native
+DevOps & Testing: Docker, Git, GitHub Actions, CI/CD, Jest, Postman
+
+Research
+AI Powered Predictive Analytics for Personalized Learning and Improved Holistic Development: An Ethical
+Framework⁠ , Published in Computology: Journal of Applied Computer Science and Intelligent Technologies
+DOI: 10.17492/computology.v5i1.2505
+Sole author. Built a multi-class classifier (11 classes) on a public Kaggle dataset of 1,000 student records, using feature
+engineering and data preprocessing.
+Compared Random Forest, Naive Bayes and RNN. Random Forest led with 92% precision, 91% recall and 91% F1, ahead of
+RNN (83/81/82) and Naive Bayes (75/74/74).
+Proposed an ethical AI framework for responsible use of student data.
+
+Education
+MCA - ICEM Pune - 71% | BSC-IT - SIES NERUL - 63%
+
+Certifications
+Python Data Analysis and Visualisation | MERN Developer Bootcamp | AWS Fundamentals
+
+
